@@ -8,16 +8,13 @@ import { Tag } from './Tag';
 import FavoriteHeart from './FavoriteHeart';
 import { radius, spacing, font } from '../theme';
 
-// Cartão genérico (classe/magia/condição/dica).
-// GESTO: duplo-toque favorita (estilo Instagram) e dispara um "burst" animado.
-// TAP simples abre o item (onPress).
 type Props = {
   favorite: Favorite;
   title: string;
   subtitle?: string;
   body?: string;
   tags?: string[];
-  badge?: string; // ex.: "Nível 3", "Valor 1"
+  badge?: string;
   onPress?: () => void;
   showHeart?: boolean;
 };
@@ -37,7 +34,6 @@ export default function EntityCard({
   const burst = useRef(new Animated.Value(0)).current;
 
   const doBurst = () => {
-    // só favorita no duplo-toque se ainda não for favorito (evita remover sem querer)
     if (!isFavorite(favorite.type, favorite.id)) toggleFavorite(favorite);
     if (reduzirMovimento) return;
     burst.setValue(0);
@@ -87,7 +83,6 @@ export default function EntityCard({
           </View>
         )}
 
-        {/* coração do burst do duplo-toque */}
         <Animated.Text style={[styles.burst, { color: colors.heart, pointerEvents: 'none' }, burstStyle]}>
           ♥
         </Animated.Text>

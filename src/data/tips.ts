@@ -1,5 +1,3 @@
-﻿// Dicas — separadas por perfil de usuário (Game Master / Jogador).
-// A tela /dicas troca o conteúdo conforme o perfil logado (requisito opcional: perfis de usuário).
 
 import type { EditorialMeta } from './editorial';
 
@@ -16,7 +14,6 @@ const TIP_SOURCE = 'GM Core / Player Core (Remaster) — boas práticas editoria
 const REVIEWED = '2026-07-12';
 
 export const tips: Tip[] = [
-  // ---- Game Master ----
   {
     id: 'construindo-encontros',
     titulo: 'Construindo encontros',
@@ -57,7 +54,6 @@ export const tips: Tip[] = [
     resumo:
       'Prepare situações, não roteiros. Liste o que os inimigos querem e deixe as ações dos jogadores importarem — evita o efeito de "trilho".',
   },
-  // ---- Jogador ----
   {
     id: 'economia-de-acoes',
     titulo: 'Economia de ações',

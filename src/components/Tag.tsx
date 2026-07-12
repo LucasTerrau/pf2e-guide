@@ -3,7 +3,6 @@ import { View, Text, StyleSheet } from 'react-native';
 import { useSettings } from '../context/SettingsContext';
 import { radius, font } from '../theme';
 
-// mapeia rótulos a cores da paleta (nunca depender só de cor: sempre há o texto)
 const palette: Record<string, 'green' | 'blue' | 'purple' | 'red' | 'gold'> = {
   Comum: 'green', Divino: 'green', Cura: 'green', Suporte: 'green', Habilidoso: 'green',
   Percepção: 'blue', Arcano: 'blue', Movimento: 'blue', Defesa: 'blue', Destreza: 'blue', Utilidade: 'blue',

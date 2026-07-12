@@ -3,8 +3,6 @@ import { View, Text, Pressable, StyleSheet } from 'react-native';
 import { useSettings } from '../context/SettingsContext';
 import { radius, spacing, font } from '../theme';
 
-// Elemento de interface #4: Radio buttons (componente).
-// Usado na tela de login para escolher o perfil (Game Master / Jogador).
 export type RadioOption<T extends string> = { value: T; label: string; icon?: string };
 
 type Props<T extends string> = {

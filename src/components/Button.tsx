@@ -3,7 +3,6 @@ import { Pressable, Text, StyleSheet, ActivityIndicator, ViewStyle } from 'react
 import { useSettings } from '../context/SettingsContext';
 import { radius, spacing, font } from '../theme';
 
-// Elemento de interface #1: Botão (componente).
 type Props = {
   label: string;
   onPress: () => void;

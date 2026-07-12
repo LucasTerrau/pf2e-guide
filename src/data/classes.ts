@@ -1,11 +1,3 @@
-// Licenças de classe — estrutura fixa do documento mestre (cap. 11):
-// visão, motor, preparação, primeiro turno, recuperação de erro.
-// Conteúdo em PT-BR, PF2e Remaster. Não copia texto do Archives of Nethys.
-//
-// Campos opcionais (papel, decisoesNivel1, cicloDeTurno, recuperacaoRecursos,
-// errosComuns, labIds, capstoneId) só estão preenchidos para as classes que já
-// receberam a licença completa (padrão de qualidade do pacote C1: Guerreiro e
-// Feiticeiro). As demais têm apenas turnCard — o resto é backlog.
 
 import type { EditorialMeta } from './editorial';
 

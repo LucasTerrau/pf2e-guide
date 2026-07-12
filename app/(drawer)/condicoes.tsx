@@ -27,7 +27,6 @@ export default function Condicoes() {
       <ScrollView contentContainerStyle={{ padding: spacing.lg, paddingBottom: 40 }} keyboardShouldPersistTaps="handled">
         <SearchBar value={q} onChangeText={setQ} placeholder="Buscar condições..." />
 
-        {/* filtro por categoria (chips) */}
         <View style={styles.chips}>
           {categorias.map((c) => {
             const active = cat === c;

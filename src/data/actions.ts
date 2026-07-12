@@ -1,4 +1,3 @@
-// Ações pesquisáveis — referência rápida (cap. 8.1 do plano mestre).
 
 import type { EditorialMeta } from './editorial';
 
@@ -21,7 +20,6 @@ const AON_SOURCE = 'Player Core (Remaster) — Archives of Nethys';
 const REVIEWED = '2026-07-12';
 
 export const actions: GameAction[] = [
-  // ---- Movimento ----
   {
     id: 'stride',
     nome: 'Passo Largo',
@@ -72,7 +70,6 @@ export const actions: GameAction[] = [
     reviewedAt: REVIEWED,
     resumo: 'Você se levanta da condição Caído, encerrando a penalidade de ataque e o -2 de CA que ela impunha.',
   },
-  // ---- Combate ----
   {
     id: 'strike',
     nome: 'Golpe',
@@ -165,7 +162,6 @@ export const actions: GameAction[] = [
       'Sai da ordem de iniciativa no início do seu turno sem agir, podendo retomar suas ações depois de qualquer outro participante antes do fim da rodada.',
     erroComum: 'Se a rodada terminar sem você ter retomado a iniciativa, as ações daquele turno são perdidas.',
   },
-  // ---- Percepção ----
   {
     id: 'seek',
     nome: 'Procurar',
@@ -204,7 +200,6 @@ export const actions: GameAction[] = [
       'Move-se até metade do Deslocamento tentando permanecer indetectável ou escondido, com o mestre comparando sua Furtividade à Percepção de cada observador ao final do movimento.',
     erroComum: 'Falar ou fazer barulho alto durante o movimento rebaixa o resultado de indetectável para apenas escondido.',
   },
-  // ---- Social ----
   {
     id: 'demoralize',
     nome: 'Demoralizar',
@@ -244,7 +239,6 @@ export const actions: GameAction[] = [
       'Usa um gesto, truque ou fala distraída para testar Blefe contra a Percepção de quem você quer despistar, ficando escondido de quem falhar em perceber.',
     erroComum: 'O efeito termina assim que você faz qualquer coisa além de usar Passo ou Furtividade — inclusive um Golpe, que ainda assim conta com o alvo desprevenido.',
   },
-  // ---- Atletismo ----
   {
     id: 'trip',
     nome: 'Derrubar',
@@ -258,7 +252,6 @@ export const actions: GameAction[] = [
       'Testa Atletismo contra o Reflexos do alvo para jogá-lo ao chão, deixando-o com a condição Caído em caso de sucesso.',
     erroComum: 'Exige uma mão livre e que o alvo não seja mais de um tamanho maior que você; criaturas sem pernas costumam ser imunes.',
   },
-  // ---- Conhecimento e Cura ----
   {
     id: 'recall-knowledge',
     nome: 'Recordar Conhecimento',

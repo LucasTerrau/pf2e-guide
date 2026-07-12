@@ -1,4 +1,3 @@
-// Glossário bilíngue PT/EN — termos controlados (cap. 11.1 do plano mestre).
 
 import type { EditorialMeta } from './editorial';
 
@@ -18,7 +17,6 @@ const AON_SOURCE = 'Player Core (Remaster) — Archives of Nethys';
 const REVIEWED = '2026-07-12';
 
 export const glossario: GlossaryEntry[] = [
-  // ---- Termos mecânicos gerais ----
   {
     id: 'grau-de-sucesso',
     source: AON_SOURCE,
@@ -194,7 +192,6 @@ export const glossario: GlossaryEntry[] = [
     categoria: 'geral',
     relatedIds: ['rodada'],
   },
-  // ---- Ações e combate ----
   {
     id: 'flanquear',
     source: AON_SOURCE,
@@ -245,7 +242,6 @@ export const glossario: GlossaryEntry[] = [
       'Ação de 1 ação usada no seu turno para manter ativa uma magia com duração sustentada, geralmente dentro de uma janela de rodadas após a conjuração.',
     categoria: 'ação',
   },
-  // ---- Condições ----
   {
     id: 'desprevenido',
     source: AON_SOURCE,
@@ -303,7 +299,6 @@ export const glossario: GlossaryEntry[] = [
     categoria: 'condição',
     relatedIds: ['teste-plano'],
   },
-  // ---- Magia ----
   {
     id: 'cantrip',
     source: AON_SOURCE,
@@ -398,7 +393,6 @@ export const glossario: GlossaryEntry[] = [
     categoria: 'magia',
     relatedIds: ['rank'],
   },
-  // ---- Classe ----
   {
     id: 'ataque-furtivo',
     source: AON_SOURCE,
@@ -456,7 +450,6 @@ export const glossario: GlossaryEntry[] = [
     definicao: 'Modo de combate (comum ao Monge) ativado por uma ação que muda os golpes e opções disponíveis até ser encerrado.',
     categoria: 'classe',
   },
-  // ---- Traits ----
   {
     id: 'manipular',
     source: AON_SOURCE,
@@ -481,7 +474,6 @@ export const glossario: GlossaryEntry[] = [
     definicao: 'Traço de ações que exigem foco mental, geralmente impedidas pela condição Atordoado ou por não conseguir se concentrar.',
     categoria: 'trait',
   },
-  // ---- Equipamento ----
   {
     id: 'escudo',
     source: AON_SOURCE,

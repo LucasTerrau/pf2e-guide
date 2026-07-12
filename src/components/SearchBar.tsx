@@ -3,7 +3,6 @@ import { View, TextInput, Text, StyleSheet } from 'react-native';
 import { useSettings } from '../context/SettingsContext';
 import { radius, spacing, font } from '../theme';
 
-// Campo de entrada de pesquisa (RF-03 / requisito: 1 TextInput para pesquisar).
 type Props = {
   value: string;
   onChangeText: (t: string) => void;
