@@ -1,3 +1,6 @@
+// Magias — tela /magias. Schema Remaster (traditions[] em vez de tradição única,
+// traits em vez de escola Legacy — o Remaster removeu escolas de magia).
+// Conteúdo verificado contra o Archives of Nethys (2e.aonprd.com) em 12/07/2026.
 
 import type { EditorialMeta } from './editorial';
 

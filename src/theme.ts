@@ -1,3 +1,5 @@
+// Design tokens do PF2e Guide — estética "terminal / CLI" do protótipo.
+// Fundo quase preto, acento âmbar/ouro, cartões escuros com borda sutil.
 
 export const colors = {
   bg: '#0C0C0E',
@@ -13,6 +15,7 @@ export const colors = {
   heart: '#D6564A',
   tab: '#0A0A0C',
 
+  // paleta de tags por categoria
   green: '#5AA469', // Comum / Divino / Cura
   greenSoft: 'rgba(90,164,105,0.14)',
   blue: '#5A8BB0', // Arcano / Percepção
@@ -24,6 +27,7 @@ export const colors = {
   amberSoft: 'rgba(224,174,78,0.16)',
 };
 
+// contraste alto (tecnologia assistiva) — sobrepõe alguns tokens
 export const highContrast = {
   bg: '#000000',
   card: '#0A0A0A',

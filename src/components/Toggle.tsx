@@ -3,6 +3,8 @@ import { Pressable, Animated, Text, View, StyleSheet } from 'react-native';
 import { useSettings } from '../context/SettingsContext';
 import { font, spacing } from '../theme';
 
+// Elemento de interface #6: Toggle/switch (componente).
+// Também demonstra AnimatedView: o "polegar" desliza animado.
 type Props = { label: string; value: boolean; onChange: () => void };
 
 export default function Toggle({ label, value, onChange }: Props) {

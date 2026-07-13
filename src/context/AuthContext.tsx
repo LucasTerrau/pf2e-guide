@@ -107,6 +107,8 @@ async function loadProfile(uid: string, email: string, fallbackName: string): Pr
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<AppUser | null>(null);
   const [loading, setLoading] = useState(true);
+  // Evita que onAuthStateChanged tente criar/carregar um perfil no meio
+  // de um cadastro ou login iniciado manualmente.
   const authOperationRef = useRef<'login' | 'register' | null>(null);
 
   useEffect(() => {
@@ -117,6 +119,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           try {
             const storedUser = JSON.parse(raw) as AppUser;
             setUser(storedUser);
+            // Migra a sessão das versões anteriores para o cadastro local,
+            // preservando inclusive o perfil Game Master após o logout.
             await saveDemoAccount(storedUser);
           } catch {
             await AsyncStorage.removeItem(DEMO_KEY);
@@ -133,6 +137,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           return;
         }
 
+        // createUserWithEmailAndPassword e signInWithEmailAndPassword disparam
+        // este listener imediatamente. Durante uma operação manual, a própria
+        // função de login/cadastro carrega o perfil para impedir uma condição
+        // de corrida que transformava contas GM em jogador.
         if (authOperationRef.current) return;
 
         const profile = await loadProfile(
@@ -168,6 +176,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         demo: true,
       };
 
+      // Contas criadas no cadastro local mantêm nome e perfil depois do logout.
       await saveDemoAccount(demoUser);
       await AsyncStorage.setItem(DEMO_KEY, JSON.stringify(demoUser));
       setUser(demoUser);

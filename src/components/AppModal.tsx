@@ -4,6 +4,7 @@ import { useSettings } from '../context/SettingsContext';
 import { radius, spacing, font } from '../theme';
 import Button from './Button';
 
+// Elemento de interface #2: Modal (componente).
 type Props = {
   visible: boolean;
   title: string;

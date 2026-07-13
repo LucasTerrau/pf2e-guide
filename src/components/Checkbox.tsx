@@ -3,6 +3,7 @@ import { Pressable, Text, View, StyleSheet } from 'react-native';
 import { useSettings } from '../context/SettingsContext';
 import { font, spacing } from '../theme';
 
+// Elemento de interface #5: Checkbox (componente). Ex.: "lembrar de mim" no login.
 type Props = { label: string; checked: boolean; onChange: (v: boolean) => void };
 
 export default function Checkbox({ label, checked, onChange }: Props) {

@@ -3,6 +3,7 @@ import { View, Text, Pressable, StyleSheet, Modal } from 'react-native';
 import { useSettings } from '../context/SettingsContext';
 import { radius, spacing, font } from '../theme';
 
+// Elemento de interface #3: Dropdown (componente).
 type Props<T extends string> = {
   label?: string;
   value: T;

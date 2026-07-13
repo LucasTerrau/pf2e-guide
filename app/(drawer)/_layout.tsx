@@ -17,6 +17,9 @@ export default function DrawerLayout() {
     <Drawer drawerContent={(props) => <CustomDrawer {...props} />} screenOptions={{ headerStyle: { backgroundColor: colors.bg }, headerTintColor: colors.gold, headerTitleStyle: { fontFamily: font.mono, fontWeight: '700' }, sceneStyle: { backgroundColor: colors.bg }, drawerActiveTintColor: colors.gold, drawerInactiveTintColor: colors.textMuted, drawerActiveBackgroundColor: colors.goldSoft }}>
       <Drawer.Screen name="(tabs)" options={{ title: 'Início', headerShown: false, drawerIcon: ({ color, size }) => <Ionicons name="home-outline" color={color} size={size} /> }} />
       <Drawer.Screen name="dicas" options={{ title: user?.perfil === 'gm' ? 'Dicas para o Mestre' : 'Dicas para o Jogador', drawerIcon: ({ color, size }) => <Ionicons name="bulb-outline" color={color} size={size} /> }} />
+      {/* Condições, Magias, Ações e Glossário viraram categorias da aba Catálogo;
+          continuam registradas como rota (busca e favoritos linkam direto pra elas),
+          só ficam ocultas do menu do drawer. */}
       <Drawer.Screen name="condicoes" options={{ title: 'Condições', drawerItemStyle: { display: 'none' } }} />
       <Drawer.Screen name="magias" options={{ title: 'Magias e Habilidades', drawerItemStyle: { display: 'none' } }} />
       <Drawer.Screen name="acoes" options={{ title: 'Ações', drawerItemStyle: { display: 'none' } }} />

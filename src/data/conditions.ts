@@ -1,3 +1,4 @@
+﻿// Condições do núcleo (cap. 12.2 do documento mestre). Termos PT/EN para busca tolerante.
 
 import type { EditorialMeta } from './editorial';
 

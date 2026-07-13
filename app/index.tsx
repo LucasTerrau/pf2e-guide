@@ -3,6 +3,7 @@ import { View, ActivityIndicator } from 'react-native';
 import { useAuth } from '../src/context/AuthContext';
 import { colors } from '../src/theme';
 
+// Roteia conforme autenticação: logado -> app; senão -> login.
 export default function Index() {
   const { user, loading } = useAuth();
 

@@ -47,6 +47,7 @@ export default function DetalheClasse() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
+      {/* header com voltar + título + favoritar */}
       <View style={[styles.header, { paddingTop: insets.top + 8, borderColor: colors.goldDim }]}>
         <Pressable onPress={() => router.back()} hitSlop={10} accessibilityLabel="Voltar" accessibilityRole="button">
           <Ionicons name="arrow-back" size={24} color={colors.gold} />
@@ -150,6 +151,7 @@ export default function DetalheClasse() {
           </Secao>
         )}
 
+        {/* Dica do mestre — destaque */}
         <View style={[styles.gmTip, { backgroundColor: colors.card, borderColor: colors.goldDim }]}>
           <Text style={[styles.gmTitle, { color: colors.gold }]}>Dica do mestre</Text>
           <Text style={[styles.body, { color: colors.textMuted }]}>{cls.dicaMestre}</Text>

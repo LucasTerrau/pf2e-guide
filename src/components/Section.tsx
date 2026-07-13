@@ -3,6 +3,7 @@ import { Text, View, StyleSheet } from 'react-native';
 import { useSettings } from '../context/SettingsContext';
 import { font, spacing } from '../theme';
 
+// Cabeçalho de seção com "prompt" terminal (> SEÇÃO), estética CLI.
 export function SectionHeader({ children }: { children: string }) {
   const { colors } = useSettings();
   return (

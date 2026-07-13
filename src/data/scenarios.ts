@@ -1,3 +1,5 @@
+// Cenários interativos — motor de prática (cap. 9 do plano mestre).
+// Cada cenário é uma decisão observável: setup, objetivo, estado e escolhas com feedback.
 
 import type { EditorialMeta } from './editorial';
 
@@ -29,6 +31,7 @@ const AON_SOURCE = 'Player Core (Remaster) — Archives of Nethys';
 const REVIEWED = '2026-07-12';
 
 export const scenarios: Scenario[] = [
+  // ---- Guerreiro (Fighter) ----
   {
     id: 'lab-guerreiro-01',
     type: 'aplicacao',
@@ -230,6 +233,7 @@ export const scenarios: Scenario[] = [
     reviewedAt: REVIEWED,
     xp: 130,
   },
+  // ---- Feiticeiro (Sorcerer) ----
   {
     id: 'lab-feiticeiro-01',
     type: 'aplicacao',
@@ -420,6 +424,7 @@ export const scenarios: Scenario[] = [
     reviewedAt: REVIEWED,
     xp: 130,
   },
+  // ---- Cenários de aplicação vinculados às 9 lições novas ----
   {
     id: 'aplicacao-proficiencia',
     type: 'aplicacao',

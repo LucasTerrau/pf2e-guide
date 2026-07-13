@@ -34,6 +34,7 @@ export default function Magias() {
       <ScrollView contentContainerStyle={{ padding: spacing.lg, paddingBottom: 40 }} keyboardShouldPersistTaps="handled">
         <SearchBar value={q} onChangeText={setQ} placeholder="Buscar magias..." />
 
+        {/* filtro por tradição (chips) */}
         <View style={styles.chips}>
           {traditions.map((t) => {
             const active = trad === t;

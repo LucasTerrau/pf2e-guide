@@ -1,3 +1,5 @@
+﻿// Índice de busca unificado (RF-03). Une classes, magias, condições, dicas,
+// ações, glossário e lições num formato comum, com busca tolerante a PT e EN.
 
 import { classes } from './classes';
 import { spells, traditionLabels } from './spells';
@@ -14,8 +16,8 @@ export type SearchItem = {
   id: string;
   type: SearchType;
   title: string;
-  meta: string;
-  keywords: string;
+  meta: string; // subtítulo mostrado no card
+  keywords: string; // texto usado no match (PT + EN, minúsculo)
 };
 
 export const searchIndex: SearchItem[] = [
@@ -76,6 +78,7 @@ export function search(query: string): SearchItem[] {
   return searchIndex.filter((item) => norm(item.keywords).includes(q));
 }
 
+// rota de destino ao tocar num resultado
 export const routeFor: Record<SearchType, (id: string) => string> = {
   classe: (id) => `/classe/${id}`,
   magia: () => '/(drawer)/magias',
