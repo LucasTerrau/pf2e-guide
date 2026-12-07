@@ -1,5 +1,7 @@
 # PF2E Guide — projeto final mobile
 
+[![CI](https://github.com/LucasTerrau/pf2e-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/LucasTerrau/pf2e-guide/actions/workflows/ci.yml)
+
 Aplicativo mobile de onboarding de Pathfinder 2e desenvolvido em React Native com Expo Router. A versão acadêmica combina uma trilha introdutória, consulta de regras, perfis de Jogador/Game Master, autenticação e CRUD de anotações.
 
 ## Requisitos demonstrados
@@ -48,6 +50,15 @@ npm run build:apk
 ```
 
 O perfil `preview` do `eas.json` gera um APK instalável.
+
+
+## Integração contínua
+
+O GitHub Actions roda o [`.github/workflows/ci.yml`](.github/workflows/ci.yml) a cada push na `Main` e em cada pull request:
+
+1. instala as dependências com `pnpm install --frozen-lockfile`, que falha se o `pnpm-lock.yaml` estiver desatualizado;
+2. confere os tipos com o TypeScript (`pnpm run typecheck`);
+3. monta o bundle JavaScript do Android com `expo export --platform android`, que falha se algum import ou arquivo estiver quebrado.
 
 ## Roteiro curto de apresentação
 

@@ -1,0 +1,36 @@
+# Confere o app a cada push na Main e em cada pull request.
+name: CI
+
+on:
+  push:
+    branches: [Main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verificar:
+    name: Tipos e bundle Android
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v5
+
+      - name: Instalar o pnpm 9
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Instalar o Node 22
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Instalar as dependências pelo pnpm-lock.yaml
+        run: pnpm install --frozen-lockfile
+
+      - name: Conferir os tipos (TypeScript)
+        run: pnpm run typecheck
+
+      - name: Montar o bundle JavaScript do Android
+        run: pnpm exec expo export --platform android --output-dir dist
