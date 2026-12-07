@@ -9,7 +9,7 @@ on:
 
 jobs:
   verificar:
-    name: Tipos e bundle Android
+    name: Tipos, expo-doctor e bundle Android
     runs-on: ubuntu-latest
     steps:
       - name: Baixar o código
@@ -31,6 +31,9 @@ jobs:
 
       - name: Conferir os tipos (TypeScript)
         run: pnpm run typecheck
+
+      - name: Conferir as dependências com o expo-doctor
+        run: pnpm run doctor
 
       - name: Montar o bundle JavaScript do Android
         run: pnpm exec expo export --platform android --output-dir dist

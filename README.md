@@ -58,7 +58,8 @@ O GitHub Actions roda o [`.github/workflows/ci.yml`](.github/workflows/ci.yml) a
 
 1. instala as dependências com `pnpm install --frozen-lockfile`, que falha se o `pnpm-lock.yaml` estiver desatualizado;
 2. confere os tipos com o TypeScript (`pnpm run typecheck`);
-3. monta o bundle JavaScript do Android com `expo export --platform android`, que falha se algum import ou arquivo estiver quebrado.
+3. roda o `expo-doctor` (`pnpm run doctor`), que confere se as versões das dependências batem com o SDK do Expo;
+4. monta o bundle JavaScript do Android com `expo export --platform android`, que falha se algum import ou arquivo estiver quebrado.
 
 ## Roteiro curto de apresentação
 
